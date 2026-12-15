@@ -1,0 +1,35 @@
+# Datasets (large binary files are distributed separately)
+dataset/
+data/*.h5
+data/*.hdf5
+*.hdf5
+*.h5
+
+# Training logs and generated outputs
+log/
+logs/
+*.log
+allacc.txt
+
+# Virtual environments
+myenv/
+venv/
+.venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local notes and temporary files
+0test.txt
+注意.md
+*.tmp
+*.bak

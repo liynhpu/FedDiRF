@@ -1,0 +1,17 @@
+name: feddirf
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.7
+  - pytorch=1.13
+  - torchvision=0.14
+  - cudatoolkit=11.7
+  - numpy
+  - scipy
+  - scikit-learn
+  - pandas
+  - tqdm
+  - tensorboard
+  - pip
