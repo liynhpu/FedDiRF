@@ -52,7 +52,7 @@ def get_argparse():
     parser.add_argument('--note', type=str, default='generalization_adjustment')
     parser.add_argument('--display', action='store_true')
     parser.add_argument('--w0', type=float, default=0.5)
-    parser.add_argument('--root_dir', type=str, default='/root/FedDiRF_logs/FeatExport')
+    parser.add_argument('--root_dir', type=str, default='/path/to/FedDiRF/logs/FeatExport')
     parser.add_argument('--gpu', type=str, default='0')
     parser.add_argument('--weight_decay', type=float, default=1e-5)
     parser.add_argument('--gen_input_size', type=float, default=512)
